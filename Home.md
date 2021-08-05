@@ -1,3 +1,1 @@
-![UCSB Bren logo](https://bren.ucsb.edu/themes/custom/bren/images/logo-bren-white.svg)
- Welcome to the hub-shale wiki!
-Still working on this page, but theres plenty to look at elsewhere...
+<(..)>
